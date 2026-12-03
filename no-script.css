@@ -1,0 +1,51 @@
+
+/* HTML + CSS only. 交互由原生 details、复选框与单选框实现。 */
+.css-shell{min-height:100vh;background:var(--paper);color:var(--ink);overflow:clip}.css-choice{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.css-choice:focus-visible+label{outline:2px solid var(--cinnabar)}
+#css-night:checked~.css-shell{--paper:#18282c;--paper-bright:#203338;--ink:#e2dfd0;--muted:#abbdb8;--cinnabar:#cf8e79;--line:rgba(205,220,210,.2);--wash:#253a3e;--header:rgba(23,40,44,.96)}.day-word{display:none}#css-night:checked~.css-shell .day-word{display:inline}#css-night:checked~.css-shell .night-word{display:none}#css-night:focus-visible~.css-shell .css-night-label,#css-menu:focus-visible~div .css-menu-label{outline:2px solid var(--cinnabar);outline-offset:4px}
+.css-night-label,.css-menu-label{cursor:pointer;padding:9px 7px;min-height:44px;font-size:15px;white-space:nowrap;display:inline-flex;align-items:center}.css-menu-label{display:none}.museum-header,.site-header{background:var(--header)}.museum-header{position:sticky;top:0}.css-shell .site-header nav a{white-space:nowrap}.css-shell .reveal,.css-shell .note-slip{opacity:1;transform:none}.portrait-link{display:block}.card-read a{color:var(--cinnabar);border-bottom:1px solid var(--line);padding:7px}.floating-verse{cursor:pointer}.css-shell .landscape-tile{display:block}.css-shell .notes-list .note-slip{opacity:1;animation:none}
+.css-labels{display:flex;flex-wrap:wrap;gap:12px;margin:15px 0 24px}.css-labels label{padding:10px 20px;border:1px solid var(--line);cursor:pointer;min-height:46px;font-size:16px;color:var(--ink)}.css-choice:focus-visible~.css-labels{outline:1px dashed var(--cinnabar);outline-offset:5px}.css-tabgroup{margin-top:25px}.css-panels>.route-panel,.css-panels>.season-panel{display:none}.css-tabgroup .route-panel{margin-top:30px}.css-tabgroup .css-labels{border-block:1px solid var(--line);padding:15px 0}.css-tabgroup .css-labels label{border-radius:50%;border:0}.plain-type .css-labels label{font-size:14px;padding:6px 12px;min-height:40px}.poem-lines{font-size:24px}#type-1:checked~.poem-lines{font-size:28px}#type-2:checked~.poem-lines{font-size:32px}
+.plain-draw{border-block-end:1px solid var(--line);padding:18px 0}.plain-draw summary{font-family:var(--calligraphy);font-size:27px;cursor:pointer;padding:8px 0}.plain-draw blockquote{font-family:var(--calligraphy);font-size:30px;line-height:1.8;margin:25px 0}.plain-draw>p{color:var(--muted);font-size:15px}.plain-quiz{margin:22px 0;padding-bottom:22px;border-bottom:1px solid var(--line)}.plain-quiz>p{font-family:var(--calligraphy);font-size:25px;margin-bottom:12px}.plain-quiz summary{cursor:pointer;font-size:15px;color:var(--cinnabar);padding:8px 0}.plain-quiz details h3{font-size:23px;margin:16px 0}.plain-quiz details p{font-size:15px;color:var(--muted)}.plain-writing{margin-top:30px}.plain-writing label{display:block;margin-bottom:14px}.plain-writing textarea{margin-bottom:15px}.plain-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}.plain-paths a{padding:25px;border:1px solid var(--line)}.plain-paths h3{font-family:var(--calligraphy);font-size:29px;margin-bottom:15px}.plain-paths p{color:var(--muted)}
+#css-night:checked~.css-shell .hero-art{filter:brightness(.43) saturate(.45);opacity:.8}#css-night:checked~.css-shell .hero-wash{background:linear-gradient(0deg,var(--paper),transparent 45%),linear-gradient(90deg,#18282c77,transparent)}#css-night:checked~.css-shell .hero h1,#css-night:checked~.css-shell .hero-description{color:var(--ink)}#css-night:checked~.css-shell .catalog-image img,#css-night:checked~.css-shell .biography-art img{mix-blend-mode:normal;opacity:.8}#css-night:checked~.css-shell .primary{color:#172a2b}
+@media(max-width:1020px){.css-menu-label{display:inline-flex}.css-shell .museum-header nav,.css-shell .site-header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper-bright);padding:20px 6%;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;border-bottom:1px solid var(--line)}#css-menu:checked~nav{display:grid}.css-shell .museum-header nav a,.css-shell .site-header nav a{font-size:15px;letter-spacing:1px}.site-header{gap:18px}.header-actions{gap:10px}.site-header .brand{flex-shrink:0}}
+@media(max-width:700px){.css-labels{gap:8px}.css-labels label{padding:8px 13px;font-size:14px}.css-tabgroup .css-labels label{padding:10px 12px}.plain-paths{grid-template-columns:1fr}.plain-type .css-labels{gap:7px}.poem-lines{font-size:21px}.css-night-label,.css-menu-label{font-size:14px;padding:8px 5px}.museum-tools,.header-actions{gap:8px}.plain-writing{margin-top:25px}.plain-draw blockquote{font-size:26px}.css-shell .season-reading .work-row{overflow-wrap:anywhere}.css-shell .poem-clause{max-width:100%}}
+#people-0:checked~.css-labels label[for="people-0"],#people-0:checked~.filter-bar label[for="people-0"]{background:var(--ink);color:var(--paper)}
+#people-1:checked~.css-labels label[for="people-1"],#people-1:checked~.filter-bar label[for="people-1"]{background:var(--ink);color:var(--paper)}
+#people-2:checked~.css-labels label[for="people-2"],#people-2:checked~.filter-bar label[for="people-2"]{background:var(--ink);color:var(--paper)}
+#period-0:checked~.css-labels label[for="period-0"],#period-0:checked~.filter-bar label[for="period-0"]{background:var(--ink);color:var(--paper)}
+#period-1:checked~.css-labels label[for="period-1"],#period-1:checked~.filter-bar label[for="period-1"]{background:var(--ink);color:var(--paper)}
+#period-2:checked~.css-labels label[for="period-2"],#period-2:checked~.filter-bar label[for="period-2"]{background:var(--ink);color:var(--paper)}
+#period-3:checked~.css-labels label[for="period-3"],#period-3:checked~.filter-bar label[for="period-3"]{background:var(--ink);color:var(--paper)}
+#period-4:checked~.css-labels label[for="period-4"],#period-4:checked~.filter-bar label[for="period-4"]{background:var(--ink);color:var(--paper)}
+#journey-0:checked~.css-labels label[for="journey-0"],#journey-0:checked~.filter-bar label[for="journey-0"]{background:var(--ink);color:var(--paper)}
+#journey-1:checked~.css-labels label[for="journey-1"],#journey-1:checked~.filter-bar label[for="journey-1"]{background:var(--ink);color:var(--paper)}
+#journey-2:checked~.css-labels label[for="journey-2"],#journey-2:checked~.filter-bar label[for="journey-2"]{background:var(--ink);color:var(--paper)}
+#journey-3:checked~.css-labels label[for="journey-3"],#journey-3:checked~.filter-bar label[for="journey-3"]{background:var(--ink);color:var(--paper)}
+#journey-4:checked~.css-labels label[for="journey-4"],#journey-4:checked~.filter-bar label[for="journey-4"]{background:var(--ink);color:var(--paper)}
+#journey-5:checked~.css-labels label[for="journey-5"],#journey-5:checked~.filter-bar label[for="journey-5"]{background:var(--ink);color:var(--paper)}
+#journey-6:checked~.css-labels label[for="journey-6"],#journey-6:checked~.filter-bar label[for="journey-6"]{background:var(--ink);color:var(--paper)}
+#journey-7:checked~.css-labels label[for="journey-7"],#journey-7:checked~.filter-bar label[for="journey-7"]{background:var(--ink);color:var(--paper)}
+#season-choice-0:checked~.css-labels label[for="season-choice-0"],#season-choice-0:checked~.filter-bar label[for="season-choice-0"]{background:var(--ink);color:var(--paper)}
+#season-choice-1:checked~.css-labels label[for="season-choice-1"],#season-choice-1:checked~.filter-bar label[for="season-choice-1"]{background:var(--ink);color:var(--paper)}
+#season-choice-2:checked~.css-labels label[for="season-choice-2"],#season-choice-2:checked~.filter-bar label[for="season-choice-2"]{background:var(--ink);color:var(--paper)}
+#season-choice-3:checked~.css-labels label[for="season-choice-3"],#season-choice-3:checked~.filter-bar label[for="season-choice-3"]{background:var(--ink);color:var(--paper)}
+#type-0:checked~.plain-type label[for="type-0"]{background:var(--ink);color:var(--paper)}
+#type-1:checked~.plain-type label[for="type-1"]{background:var(--ink);color:var(--paper)}
+#type-2:checked~.plain-type label[for="type-2"]{background:var(--ink);color:var(--paper)}
+#people-1:checked~.catalog-grid [data-group="guest"],#people-2:checked~.catalog-grid [data-group="native"]{display:none}
+#journey-0:checked~.css-panels>.css-panel-0{display:grid}
+#journey-1:checked~.css-panels>.css-panel-1{display:grid}
+#journey-2:checked~.css-panels>.css-panel-2{display:grid}
+#journey-3:checked~.css-panels>.css-panel-3{display:grid}
+#journey-4:checked~.css-panels>.css-panel-4{display:grid}
+#journey-5:checked~.css-panels>.css-panel-5{display:grid}
+#journey-6:checked~.css-panels>.css-panel-6{display:grid}
+#journey-7:checked~.css-panels>.css-panel-7{display:grid}
+@media(max-width:700px){.css-tabgroup .route-panel{grid-template-columns:1fr}}
+#period-1:checked~.work-list .library-item:not([data-season="春"]){display:none}
+#period-2:checked~.work-list .library-item:not([data-season="夏"]){display:none}
+#period-3:checked~.work-list .library-item:not([data-season="秋"]){display:none}
+#period-4:checked~.work-list .library-item:not([data-season="冬"]){display:none}
+#season-choice-0:checked~.css-panels>.css-panel-0{display:block}
+#season-choice-1:checked~.css-panels>.css-panel-1{display:block}
+#season-choice-2:checked~.css-panels>.css-panel-2{display:block}
+#season-choice-3:checked~.css-panels>.css-panel-3{display:block}
