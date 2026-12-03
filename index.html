@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eee9de"><meta name="description" content="墨行诗序：沿着湖南的江河与山林，遇见齐己、王夫之、谭嗣同，以及屈原、杜甫、柳宗元的湖湘诗踪。">
+<title>墨行诗序 · 湖湘诗人长卷</title>
+<link rel="icon" href="assets/seal.webp" type="image/webp">
+<link rel="preload" href="assets/calligraphy.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="museum.css">
+<script defer src="poets.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#poets">跳至诗人图鉴</a>
+<canvas id="ink" aria-hidden="true"></canvas>
+<div class="reading-progress" aria-hidden="true"></div>
+<header class="site-header">
+ <a class="brand" href="#home" aria-label="墨行诗序，返回卷首"><span class="seal small">墨行<br>诗序</span><span>墨行诗序<small>湖 湘 诗 人 长 卷</small></span></a>
+ <nav id="navigation" aria-label="主导航"><a href="#home" class="active">卷首</a><a href="poets.html">诗人录</a><a href="anthology.html">诗文库</a><a href="routes.html">诗路</a><a href="studio.html">工坊</a><a href="collection.html">书房</a></nav>
+ <div class="header-actions"><button id="sound" class="tool" aria-pressed="false" title="开启琴音与落墨声"><span aria-hidden="true">♫</span><span class="tool-text">听琴</span></button><button id="theme" class="tool" aria-pressed="false" title="切换夜读模式"><span id="theme-icon" aria-hidden="true">☾</span><span class="tool-text" id="theme-label">夜读</span></button><button class="menu-button tool" id="menu" aria-expanded="false" aria-controls="navigation">目录</button></div>
+</header>
+<main>
+ <section id="home" class="hero">
+  <img class="hero-art" src="assets/landscape.webp" alt="水墨中的湖湘远山、江水与孤舟" width="1536" height="1024" fetchpriority="high">
+  <div class="hero-wash"></div>
+  <div class="hero-content"><p class="eyebrow">一卷湖湘 · 千年诗心</p><div class="title-row"><h1>墨行诗序</h1><span class="seal hero-seal">潇湘<br>诗境</span></div><p class="hero-subtitle">以笔为引，以墨为踪，寻访千古诗心。</p><p class="hero-description">从洞庭烟波，到潇湘深处。<br>在一纸流动的水墨间，与写诗的人相逢。</p><div class="hero-buttons"><a class="button primary" href="poets.html">入卷 · 寻诗</a><button class="text-button" id="random-poem">随缘拾句 <span aria-hidden="true">✧</span></button></div></div>
+  <div class="hero-aside" aria-hidden="true">山河为卷<span></span>诗意无终</div>
+  <div class="hero-bottom"><span class="interaction-hint"><i></i><span id="gesture-hint">移动光标，落墨成迹</span></span><a href="#preface" class="scroll-cue"><span class="brush" aria-hidden="true"></span>向下展卷</a><span class="hero-caption">潇湘烟水 · 一纸人间</span></div>
+ </section>
+<section class="home-expansion" id="more-pages"><div class="section-label"><div><p class="eyebrow">一卷之外 · 还有万千诗境</p><h2>循着墨迹，再走远一些。</h2></div><a class="text-button" href="collection.html">打开我的书房</a></div><div class="portal-grid"><a class="portal-card" href="poets.html"><h3>墨中人物</h3><p>十位人物，十种诗心。从籍贯与行旅两条线索，走近湖湘文人的世界。</p><small>10 位人物 · 生平与作品</small></a><a class="portal-card" href="anthology.html"><h3>诗卷细读</h3><p>二十七篇诗文，配有导读、词语注释与原文参考。可搜索、收藏、写读后记。</p><small>27 篇诗文 · 慢读与收藏</small></a><a class="portal-card" href="routes.html"><h3>湖湘诗路</h3><p>洞庭的波光、长沙的文脉、永州的清寂。循地名读诗，让文字与实景相逢。</p><small>8 处诗踪 · 湖南实景</small></a><a class="portal-card" href="seasons.html"><h3>四时诗境</h3><p>春鸟、夏莲、秋月、冬雪。换一个时节，也换一种读诗的心情。</p><small>春夏秋冬 · 情境阅读</small></a><a class="portal-card" href="studio.html"><h3>诗心工坊</h3><p>抽一笺今日诗，补一段熟悉的句子，再把此刻写成自己的三行。</p><small>诗签 · 诗句问答 · 三行笺</small></a><a class="portal-card" href="journal.html"><h3>读诗手记</h3><p>如何开始细读？同一片洞庭为什么有不同面貌？三篇短札，陪你多走一步。</p><small>3 篇手记 · 阅读方法</small></a></div><a class="home-photo-link" href="routes.html"><img src="assets/dongting-photo.webp" alt="湖南洞庭湖实景照片，摄影 Huangdan2060，CC BY 3.0" loading="lazy"><div><p class="eyebrow">诗里山河 · 眼前湖南</p><h2>湖光秋月两相和。</h2><p>走出画卷，在真实的湖水、楼阁与古城里，寻找诗句留下的回声。</p><p class="quiet">洞庭湖实景 · 图片来源与授权见卷后记</p></div></a></section>
+ <section id="preface" class="preface section-shell reveal">
+  <div class="section-heading"><p class="eyebrow">卷语 · 写在开篇</p><h2>一方水土，<br>养一卷诗心。</h2><p>湖湘，不只是一处地名。<br>是沅澧的芳草，是洞庭的秋风，<br>也是诗人笔下，始终不息的回声。</p></div>
+  <div class="vertical-preface"><p class="ink-text">诗藏山河，墨渡春秋。</p><p class="ink-text">我们沿着墨迹，遇见写诗的人。</p><p class="ink-text">看见他们笔下的月亮、江河，</p><p class="ink-text">风雨与离愁。</p><span class="seal">一纸<br>诗心</span></div>
+ </section>
+ <section id="poets" class="poets section-shell">
+  <div class="section-top reveal"><div><p class="eyebrow">诗人图鉴 · 墨中人物</p><h2>在墨色之间，遇见他们。</h2></div><p class="section-intro">有人生于湖湘，有人行吟于此。<br>六位精选人物，邀你走入完整的十人诗册。</p></div>
+  <div class="filter-bar"><div class="filters" role="group" aria-label="筛选诗人"><button data-filter="all" aria-pressed="true">全部诗人 <small>六</small></button><button data-filter="native" aria-pressed="false">湖南籍</button><button data-filter="guest" aria-pressed="false">客居湖湘</button></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="寻诗人 / 诗句" aria-label="按姓名或诗句搜索诗人"></label></div>
+  <p id="filter-status" class="sr-only" aria-live="polite"></p>
+  <div class="poet-grid" id="poet-grid"><article class="poet-card" data-card="qiji"><button class="portrait-link" data-poet="qiji" aria-label="阅读齐己的生平与诗作"><img src="assets/qiji.webp" alt="齐己的 AI 水墨写意插画" width="640" height="960" loading="lazy"><span class="card-stamp">湖南籍</span></button><div class="card-meta"><h3>齐己</h3><span>晚唐五代</span></div><p class="card-place">湖南 · 益阳</p><p class="card-quote ink-text">前村深雪里，昨夜一枝开。</p><p class="card-bio">生于潭州益阳的诗僧，以清幽的山林笔意，写梅香、禅心，也写世间疾苦。</p><div class="card-read"><small>一枝早梅，一颗诗心</small><button data-poet="qiji" aria-label="观齐己之诗">观其诗</button></div></article>
+<article class="poet-card" data-card="wangfuzhi"><button class="portrait-link" data-poet="wangfuzhi" aria-label="阅读王夫之的生平与诗作"><img src="assets/wangfuzhi.webp" alt="王夫之的 AI 水墨写意插画" width="640" height="960" loading="lazy"><span class="card-stamp">湖南籍</span></button><div class="card-meta"><h3>王夫之</h3><span>明末清初</span></div><p class="card-place">湖南 · 衡阳</p><p class="card-quote ink-text">莲花莲叶柳塘西，疏雨疏风斜照低。</p><p class="card-bio">衡阳人，世称船山先生。哲思之外，也以细腻诗笔留住雨后山林与日常光景。</p><div class="card-read"><small>山河入眼，风骨入诗</small><button data-poet="wangfuzhi" aria-label="观王夫之之诗">观其诗</button></div></article>
+<article class="poet-card" data-card="tansitong"><button class="portrait-link" data-poet="tansitong" aria-label="阅读谭嗣同的生平与诗作"><img src="assets/tansitong.webp" alt="谭嗣同的 AI 水墨写意插画" width="640" height="960" loading="lazy"><span class="card-stamp">湖南籍</span></button><div class="card-meta"><h3>谭嗣同</h3><span>清代</span></div><p class="card-place">湖南籍 · 浏阳</p><p class="card-quote ink-text">河流大野犹嫌束，山入潼关不解平。</p><p class="card-bio">湖南浏阳籍，生于北京。以昂扬的诗句书写胸中志向，让山河也有了不平之气。</p><div class="card-read"><small>少年意气，自有山河</small><button data-poet="tansitong" aria-label="观谭嗣同之诗">观其诗</button></div></article>
+<article class="poet-card" data-card="quyuan"><button class="portrait-link" data-poet="quyuan" aria-label="阅读屈原的生平与诗作"><img src="assets/quyuan.webp" alt="屈原的 AI 水墨写意插画" width="640" height="960" loading="lazy"><span class="card-stamp">湖湘诗踪</span></button><div class="card-meta"><h3>屈原</h3><span>战国 · 楚</span></div><p class="card-place">诗踪 · 汨罗</p><p class="card-quote ink-text">沅有芷兮澧有兰，思公子兮未敢言。</p><p class="card-bio">楚辞的代表诗人。沅澧芳草、洞庭秋水与汨罗江，将他的诗心与湖湘紧紧相连。</p><div class="card-read"><small>以香草为心，以山河为念</small><button data-poet="quyuan" aria-label="观屈原之诗">观其诗</button></div></article>
+<article class="poet-card" data-card="dufu"><button class="portrait-link" data-poet="dufu" aria-label="阅读杜甫的生平与诗作"><img src="assets/dufu.webp" alt="杜甫的 AI 水墨写意插画" width="640" height="960" loading="lazy"><span class="card-stamp">湖湘诗踪</span></button><div class="card-meta"><h3>杜甫</h3><span>唐代</span></div><p class="card-place">诗踪 · 岳阳 / 长沙</p><p class="card-quote ink-text">吴楚东南坼，乾坤日夜浮。</p><p class="card-bio">晚年漂泊湖湘。在岳阳楼上写天地之阔，在江南重逢中写时代之变与人生之悲。</p><div class="card-read"><small>一叶孤舟，满怀天下</small><button data-poet="dufu" aria-label="观杜甫之诗">观其诗</button></div></article>
+<article class="poet-card" data-card="liuzongyuan"><button class="portrait-link" data-poet="liuzongyuan" aria-label="阅读柳宗元的生平与诗作"><img src="assets/liuzongyuan.webp" alt="柳宗元的 AI 水墨写意插画" width="640" height="960" loading="lazy"><span class="card-stamp">湖湘诗踪</span></button><div class="card-meta"><h3>柳宗元</h3><span>唐代</span></div><p class="card-place">诗踪 · 永州</p><p class="card-quote ink-text">孤舟蓑笠翁，独钓寒江雪。</p><p class="card-bio">谪居永州，在潇水与山林间安放孤独。清峭简淡的语言里，藏着不肯随流的心。</p><div class="card-read"><small>山水清寂，心有回声</small><button data-poet="liuzongyuan" aria-label="观柳宗元之诗">观其诗</button></div></article></div>
+  <p class="empty-state" id="no-results" hidden>这卷墨里还未寻到。试试“杜甫”“湖南”或“江雪”。</p>
+  <div class="home-more"><a href="poets.html">查看全部十位人物</a></div><p class="section-footnote">籍贯与诗踪分列 · 人物插画为 AI 写意创作，并非历史肖像</p>
+ </section>
+ <section id="verses" class="verse-section">
+  <div class="verse-mist"></div><div class="verse-heading reveal"><p class="eyebrow">诗卷长廊 · 字有回声</p><h2>有些诗句，<br>一读便是千年。</h2><p>轻触一行诗，听见纸上的回响。</p></div>
+  <div class="floating-verses" aria-label="点击诗句阅读作品">
+   <button class="floating-verse v1 ink-text" data-poet="quyuan" data-poem="0">袅袅兮秋风，洞庭波兮木叶下。<small>屈原 · 湘夫人</small></button>
+   <button class="floating-verse v2 ink-text" data-poet="dufu" data-poem="0">吴楚东南坼，乾坤日夜浮。<small>杜甫 · 登岳阳楼</small></button>
+   <button class="floating-verse v3 ink-text" data-poet="liuzongyuan" data-poem="1">欸乃一声山水绿。<small>柳宗元 · 渔翁</small></button>
+   <button class="floating-verse v4 ink-text" data-poet="qiji" data-poem="0">前村深雪里，昨夜一枝开。<small>齐己 · 早梅</small></button>
+   <button class="floating-verse v5 ink-text" data-poet="tansitong" data-poem="0">河流大野犹嫌束。<small>谭嗣同 · 潼关</small></button>
+  </div>
+ </section>
+ <section id="landscapes" class="landscapes section-shell">
+  <div class="section-top reveal"><div><p class="eyebrow">诗境集 · 诗与山河</p><h2>诗里有山河，心中有远方。</h2></div><p class="section-intro">循一幅画，走入一首诗。<br>让目光，在这里慢下来。</p></div>
+  <div class="landscape-grid">
+   <button class="landscape-tile wide" data-poet="dufu" data-poem="0"><img src="assets/landscape.webp" alt="洞庭烟波，远山与一叶轻舟的水墨意境" width="1536" height="1024" loading="lazy"><span class="landscape-label"><small>岳阳 · 洞庭烟波</small><strong>天地一浮舟</strong><span>读《登岳阳楼》</span></span></button>
+   <button class="landscape-tile" data-poet="liuzongyuan" data-poem="0"><img src="assets/snow.webp" alt="寒江孤舟，一位渔翁独钓江雪的水墨意境" width="1774" height="887" loading="lazy"><span class="landscape-label"><small>永州 · 寒江独钓</small><strong>一江雪，一人舟</strong><span>读《江雪》</span></span></button>
+   <button class="landscape-tile" data-poet="wangfuzhi" data-poem="0"><img src="assets/lotus.webp" alt="疏雨之中，莲叶、白莲与远山的水墨意境" width="1774" height="887" loading="lazy"><span class="landscape-label"><small>船山诗意 · 雨后莲塘</small><strong>疏雨落，莲心静</strong><span>读《雨余小步》</span></span></button>
+  </div>
+ </section>
+ <section id="notes" class="notes-section section-shell">
+  <div class="note-intro reveal"><p class="eyebrow">墨笺留笔 · 与诗相逢</p><h2>留一句诗，<br>给此刻的自己。</h2><p>总有一句，让你停下脚步。<br>写在这里，让墨香替你记得。</p><span class="seal">见字<br>如晤</span></div>
+  <div class="note-workspace"><form id="note-form" class="note-form"><label for="note-text">此刻，想起哪句诗？</label><textarea id="note-text" required maxlength="100" rows="3" placeholder="如：正是江南好风景，落花时节又逢君。"></textarea><div class="note-form-bottom"><label class="signature"><span>落款</span><input id="note-name" maxlength="12" placeholder="一位读诗人" aria-label="落款，最多12字"></label><span id="note-count">0 / 100</span><button class="button primary" type="submit">落笔成笺</button></div><p class="local-notice">诗笺仅保存在当前浏览器，不公开，也不跨设备同步。</p></form><div id="notes-list" class="notes-list" aria-label="我的诗笺"></div><p id="note-status" class="note-status" role="status"></p></div>
+ </section>
+ <section class="colophon reveal"><div class="colophon-lines"><p>笔墨有尽，诗意无终。</p><p>一笺一纸，敬古时吟者。</p></div><span class="seal large">墨行<br>诗序</span><a href="#home" class="text-button">再展一卷</a></section>
+</main>
+<footer><div class="footer-main"><span>© <span id="year">2026</span> 墨行诗序</span><span>一卷湖湘 · 一纸人间</span><button id="credits" class="text-button">资料与创作说明</button></div><p>图像：沿用原有水墨素材，新增湖南实景照片 · 声音：程序合成琴韵与落墨声，非真实古琴录音</p></footer>
+<div class="reading-toolbar" aria-label="阅读辅助"><button id="motion" aria-pressed="true" title="开关水墨与漂浮动效">墨迹 · 开</button><a href="#home" aria-label="返回卷首">卷首</a></div>
+<dialog id="poem-dialog" aria-labelledby="dialog-title"><button class="close-dialog" aria-label="关闭阅读弹窗">×</button><div class="dialog-body"><!-- Filled by JS --></div></dialog>
+<dialog id="credits-dialog" aria-labelledby="credits-title"><button class="close-dialog" aria-label="关闭资料说明">×</button><div class="credits-content"><p class="eyebrow">卷后记</p><h2 id="credits-title">资料与创作说明</h2><p>本站以湖南籍诗人与在湖湘留下重要诗踪的诗人为线索，不是历代全国诗人的完整名录。谭嗣同籍贯湖南浏阳，出生于北京；屈原、杜甫、柳宗元归入湖湘诗踪。</p><p>古诗词为古代作品，长篇选段均已注明。导读与注释为本站编写。不同传本可能存在文字差异，阅读弹窗提供原文及人物参考链接。</p><p>原有写意插画予以沿用，新增湖南实景照片来自 Wikimedia Commons，均为本地 WebP。<a href="credits.html" class="text-button">查看图片作者、来源与授权</a>。写意插画不作为历史容貌或实际地貌的考据资料。琴韵和音效由浏览器实时合成，默认关闭，未使用商业音乐录音。</p><h3>人物资料参考</h3><ul id="source-list"></ul><p>本网站的留笺存储在本机浏览器。清理浏览器数据会删除诗笺；如需保留，请使用每张诗笺的“保存”功能。</p></div></dialog>
+<div id="toast" role="status" class="toast"></div>
+<noscript><p class="noscript">浏览器未开启 JavaScript。可阅读诗人简介和页面内容；启用后可使用水墨、筛选、诗作弹窗与留笺。</p></noscript>
+</body></html>
